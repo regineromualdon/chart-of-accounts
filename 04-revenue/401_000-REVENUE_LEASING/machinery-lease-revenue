@@ -1,0 +1,54 @@
+> [Preset Accounts](../../README.md) > [Revenue Accounts](../README.md)
+
+# Machinery Lease Revenue
+
+Normal Balance: **CREDIT**
+
+## Description
+**Machinery Lease Revenue** is a revenue account that represents income earned by a business from leasing machinery or heavy equipment to customers under lease agreements. It includes rental income recognized over the lease term for the use of machinery utilized in construction, manufacturing, agriculture, mining, or other commercial and industrial operations.
+
+## Sample Entry
+
+The business received payment for a machinery lease after the lease period had been earned.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Cash in bank                 |  150,000 |          |
+|  Machinery Lease Revenue	 |          |  150,000 |
+```
+
+**Effect:**
+- Cash increased by ₱150,000.
+- Machinery Lease Revenue increased by ₱150,000.
+
+<br>
+
+The business recognized machinery lease revenue from lease payments previously collected in advance for the current month.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Unearned Rent Revenue        |   30,000 |          |
+|  Machinery Lease Revenue     |          |   30,000 |
+```
+
+**Effect:**
+- Unearned Rent Revenue decreased by ₱30,000.
+- Machinery Lease Revenue increased by ₱30,000.
+
+<br>
+
+The business earned machinery lease revenue and billed the customer for payment at a later date.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Accounts Receivable          |  120,000 |          |
+|  Machinery Lease Revenue     |          |  120,000 |
+```
+
+**Effect:**
+Accounts Receivable increased by ₱120,000.
+Machinery Lease Revenue increased by ₱120,000.
+

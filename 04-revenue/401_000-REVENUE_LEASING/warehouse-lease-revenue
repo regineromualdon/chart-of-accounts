@@ -1,0 +1,57 @@
+> [Preset Accounts](../../README.md) > [Revenue Accounts](../README.md)
+
+# Warehouse Lease Revenue
+
+Normal Balance: **CREDIT**
+
+## Description
+**Warehouse Lease Revenue** is a revenue account that represents income earned by a business from leasing warehouses or warehouse spaces to tenants under lease agreements. It includes rental income recognized over the lease term for the use of warehouses intended for storage, distribution, manufacturing support, or other commercial purposes.
+
+In accounting, **Warehouse Lease Revenue** is classified as an operating revenue account for businesses whose primary operations involve property leasing and is reported on the Income Statement. The account is increased as lease income is earned over the lease period, regardless of whether payment has been received. If lease payments are collected before they are earned, the amount is initially recorded as Unearned Rent Revenue and recognized as Warehouse Lease Revenue over the lease term.
+
+## Sample Entry
+
+The business received payment for a warehouse lease and the lease period had already been earned.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Cash in bank                 |  250,000 |          |
+|  Warehouse Lease Revenue     |          |  250,000 |
+```
+
+**Effect:**
+- Cash increased by ₱250,000.
+- Warehouse Lease Revenue increased by ₱250,000.
+
+<br>
+
+The business earned warehouse lease revenue that had previously been collected in advance.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Unearned Rent Revenue        |   20,000 |          |
+|  Warehouse Lease Revenue     |          |   20,000 |
+```
+
+**Effect:**
+- Unearned Rent Revenue decreased by ₱20,000.
+- Warehouse Lease Revenue increased by ₱20,000.
+
+<br>
+
+The business earned warehouse lease revenue and billed the tenant for payment at a later date.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Accounts Receivable          |  180,000 |          |
+|  Warehouse Lease Revenue     |          |  180,000 |
+```
+
+**Effect:**
+- Accounts Receivable increased by ₱180,000.
+- Warehouse Lease Revenue increased by ₱180,000.
+
+

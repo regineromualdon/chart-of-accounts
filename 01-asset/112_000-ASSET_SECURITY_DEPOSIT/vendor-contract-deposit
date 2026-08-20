@@ -1,0 +1,55 @@
+> [Preset Accounts](../../README.md) > [Asset Accounts](../README.md) > [Security Deposits](./README.md) > Security Deposits
+
+# Vendor Contract Deposit 
+
+Normal Balance: **DEBIT**
+
+## Description
+**Vendor Contract Deposit** is a non-current asset account that represents a refundable deposit paid by a business to a vendor or supplier as security for a supply, service, or procurement contract. It reflects the amount held by the vendor to ensure the fulfillment of the business's contractual obligations and is expected to be refunded upon the satisfactory completion or termination of the contract, provided that all terms and conditions have been met.
+
+In accounting, **Vendor Contract Deposit** is classified as a non-current asset because it is generally recoverable upon the completion or expiration of the contract and is not intended for immediate use in business operations. It is recorded on the Balance Sheet when the deposit is paid and remains as an asset until it is refunded or applied in accordance with the contract agreement.
+
+## Sample Entry
+
+The business paid a refundable deposit to a supplier upon signing a long-term supply contract.
+
+```
+| Description              | Debit    | Credit   |
+|--------------------------|----------|----------|
+| Vendor Contract Deposit  |   50,000 |          |
+|  Cash in bank            |          |   50,000 |
+```
+
+**Effect:**
+- Vendor Contract Deposit increased by ₱50,000.
+- Cash in bank decreased by ₱50,000.
+
+<br>
+
+The business paid a refundable security deposit to a service provider before the commencement of a maintenance contract.
+
+```
+| Description              | Debit    | Credit   |
+|--------------------------|----------|----------|
+| Vendor Contract Deposit  |   25,000 |          |
+|  Cash in bank            |          |   25,000 |
+```
+
+**Effect:**
+- Vendor Contract Deposit increased by ₱25,000.
+- Cash in bank decreased by ₱25,000.
+
+<br>
+
+The vendor refunded the contract deposit after the business successfully completed the contract and fulfilled all contractual obligations.
+
+```
+| Description                         | Debit    | Credit   |
+|-------------------------------------|----------|----------|
+| Cash in bank                        |   50,000 |          |
+|  Equipment Rental Deposit           |          |   50,000 |
+```
+
+**Effect:**
+Cash in bank increased by ₱50,000.
+Vendor Contract Deposit decreased by ₱50,000.

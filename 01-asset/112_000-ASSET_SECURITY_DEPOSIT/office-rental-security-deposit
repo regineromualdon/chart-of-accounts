@@ -1,0 +1,55 @@
+> [Preset Accounts](../../README.md) > [Asset Accounts](../README.md) > [Security Deposits](./README.md) > Security Deposits
+
+## Office Rental Security Deposit 
+
+Normal Balance: **DEBIT**
+
+## Description
+**Office Rental Security Deposit** is a non-current asset account that represents a refundable deposit paid by a business to a lessor as security for an office lease agreement. It reflects the amount held by the lessor to cover potential damages, unpaid rent, or other obligations under the lease. The deposit is expected to be refunded to the business at the end of the lease term, provided that all lease conditions have been fulfilled.
+In accounting, Office Rental Security Deposit is classified as a non-current asset because it is generally recoverable upon the expiration or termination of the lease and is not intended for immediate use in business operations. It is recorded on the Balance Sheet when the deposit is paid and remains as an asset until it is refunded or applied in accordance with the lease agreement.
+
+## Sample Entry
+
+The business paid a refundable security deposit upon signing an office lease agreement.
+
+```
+| Description                    | Debit    | Credit   |
+|--------------------------------|----------|----------|
+| Office Rental Security Deposit |   60,000 |          |
+|  Cash in bank                  |          |   60,000 |
+```
+
+**Effect:**
+- Office Rental Security Deposit increased by ₱60,000.
+- Cash in bank  decreased by ₱60,000.
+
+<br>
+
+The business paid a security deposit for a new office space on credit.
+
+```
+| Description                    | Debit    | Credit   |
+|--------------------------------|----------|----------|
+| Office Rental Security Deposit |   90,000 |          |
+|  Accounts Payable              |          |   90,000 |
+```
+
+**Effect:**
+Office Rental Security Deposit increased by ₱90,000.
+Accounts Payable increased by ₱90,000.
+
+<br>
+
+The business paid a refundable security deposit for an office rental through its bank account.
+
+```
+| Description                    | Debit    | Credit   |
+|--------------------------------|----------|----------|
+| Office Rental Security Deposit |   45,000 |          |
+|  Cash in bank                  |          |   45,000 |
+```
+
+**Effect:**
+- Office Rental Security Deposit increased by ₱45,000.
+- Cash in bank decreased by ₱45,000.
+

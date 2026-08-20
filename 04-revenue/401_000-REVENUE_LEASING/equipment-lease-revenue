@@ -1,0 +1,55 @@
+> [Preset Accounts](../../README.md) > [Revenue Accounts](../README.md)
+
+# Equipment Lease Revenue
+
+Normal Balance: **CREDIT**
+
+## Description
+**Equipment Lease Revenue** is a revenue account that represents income earned by a business from leasing equipment to customers under lease agreements. It includes rental income recognized over the lease term for the use of equipment such as office equipment, construction equipment, industrial equipment, medical equipment, information technology equipment, and other business assets.
+
+## Sample Entry
+
+The business received payment for an equipment lease after the lease period had been earned.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Cash in bank                 |  100,000 |          |
+|  Equipment Lease Revenue	   |          |  100,000 |
+```
+
+**Effect:**
+- Cash increased by ₱100,000.
+- Equipment Lease Revenue increased by ₱100,000.
+
+<br>
+
+The business recognized equipment lease revenue from lease payments previously collected in advance for the current month.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Unearned Rent Revenue        |   25,000 |          |
+|  Equipment Lease Revenue     |          |   25,000 |
+```
+
+**Effect:**
+- Unearned Rent Revenue decreased by ₱25,000.
+- Equipment Lease Revenue increased by ₱25,000.
+
+<br>
+
+The business earned equipment lease revenue and billed the customer for payment at a later date.
+
+```
+| Description                  | Debit    | Credit   |
+|------------------------------|----------|----------|
+| Accounts Receivable          |   80,000 |          |
+|  Equipment Lease Revenue     |          |   80,000 |
+```
+
+**Effect:**
+- Accounts Receivable increased by ₱80,000.
+- Equipment Lease Revenue increased by ₱80,000.
+
+
